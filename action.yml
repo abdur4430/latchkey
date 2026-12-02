@@ -1,0 +1,11 @@
+name: Latchkey
+description: Find leaked secrets, risky code and unsafe settings.
+inputs:
+  path: { description: Folder to scan, default: . }
+  fail-on: { description: Lowest level that fails the check, default: high }
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env: { SCAN_PATH: "${{ inputs.path }}", FAIL_ON: "${{ inputs.fail-on }}" }
+      run: node "$GITHUB_ACTION_PATH/src/cli.mjs" "$SCAN_PATH" --fail-on "$FAIL_ON"

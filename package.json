@@ -1,0 +1,12 @@
+{
+  "name": "latchkey-scan",
+  "version": "0.1.0",
+  "description": "Find leaked secrets, risky code and unsafe settings before you push. Optional second opinion from a local AI model.",
+  "type": "module",
+  "bin": { "latchkey": "src/cli.mjs" },
+  "exports": "./src/engine.mjs",
+  "scripts": { "test": "node --test", "scan": "node src/cli.mjs ." },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "private": true
+}
