@@ -1,0 +1,31 @@
+# Latchkey
+
+> Latchkey is a free, open-source scanner that finds leaked API keys, passwords, risky code and unsafe Docker and GitHub Actions settings. Runs in your browser, the command line or GitHub Actions.
+
+Made by Muhammad Abdur Rehman (https://abdurrehman2.netlify.app). Free and open source, MIT license.
+
+- [Use it online](https://abdur4430.github.io/latchkey/)
+- [Source code and guide](https://github.com/abdur4430/latchkey)
+- [Project page](https://abdurrehman2.netlify.app/work/latchkey)
+
+## Questions and answers
+
+### What is Latchkey?
+
+Latchkey is a free, open-source security scanner by Muhammad Abdur Rehman. It finds leaked API keys, tokens and passwords, risky JavaScript and Python code, and unsafe Docker and GitHub Actions settings.
+
+### Is my code uploaded when I use this page?
+
+No. The checks run inside this browser tab, and your files are never sent anywhere.
+
+### How do I scan a whole project or check code before a commit?
+
+Clone the repository and run node latchkey/src/cli.mjs path/to/project. Add --staged to check only what you are about to commit. It needs Node.js 20 or newer and no other packages.
+
+### Does Latchkey work with GitHub code scanning?
+
+Yes. Use --format sarif to write a SARIF report, or use Latchkey as a GitHub Action.
+
+### How does the AI review work?
+
+With --ai, a model on your own computer, run through Ollama, says whether each finding looks real. Detected secrets are masked first, and the AI can add a note but never hide a finding.

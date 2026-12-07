@@ -18,3 +18,5 @@ button,.button{font:600 16px "Avenir Next","Segoe UI",system-ui,sans-serif;borde
 #list p{margin:6px 0 0;font-size:15px}#list .where{color:#635f52}#list code{display:block;font:13px/1.5 ui-monospace,Menlo,monospace;margin-top:8px;overflow-wrap:anywhere}
 .how{padding:36px 0 60px;max-width:75ch}pre{background:#e6e1d3;padding:16px;overflow:auto;font-size:14px}
 @media(max-width:820px){.bench{grid-template-columns:1fr}header,main{padding-left:18px;padding-right:18px}.intro{padding:28px 0 22px}}
+
+.faq{max-width:75ch;padding:0 0 40px}.faq h2{margin-bottom:8px}.faq h3{font-size:18px;margin:24px 0 4px}.faq p{margin:0}footer{max-width:1240px;margin:auto;padding:24px 28px 48px;border-top:1px solid rgba(0,0,0,.15)}footer a{color:#875409}
